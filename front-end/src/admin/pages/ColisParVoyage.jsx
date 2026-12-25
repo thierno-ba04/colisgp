@@ -127,7 +127,7 @@ function ColisParVoyage({ colisData = [] }) {
       body: [[
         colis.depart || "",
         colis.destination || "",
-        `${colis.poids ?? 0} kg`,
+        `${colis.poids ?? 0} Pound`,
         colis.statut || "",
         `${colis.montant ?? 0} $`
       ]],
